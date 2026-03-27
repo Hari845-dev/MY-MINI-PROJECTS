@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Challenge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1 class="quiz-title">QUIZ</h1>
+<div class="quiz-container">
+        <div class="timer-display">
+            <div>Quiz Time: <span id="quizTimeRemaining">60</span>s</div>
+            <div>Question Time: <span id="timeRemaining">5</span>s</div>
+        </div>
+        <div class="question-counter">
+            <span id="questionCount">1/10</span>
+        </div>
+<div class="progress-bar">
+    <div class="progress"></div>
+</div>
+        <div class="question-container">
+            <h2 class="question"></h2>
+            <div class="options"></div>
+        </div>
+    </div>
+
+    <div class="results-modal">
+        <div class="modal-content">
+            <h3>Your Score: <span class="score"></span></h3>
+            <div class="star-rating"></div>
+            <div class="leaderboard-container">
+    <h4>Top Scores:</h4>
+    <ol class="leaderboard-list"></ol>
+</div>
+<button onclick="location.reload()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

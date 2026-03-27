@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern, production-ready stopwatch application with multiple timers, lap tracking, and advanced features.">
+    <title>Advanced Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with Controls -->
+    <header class="app-header" role="banner">
+        <div class="header-content">
+            <h1 class="app-title">Stopwatch</h1>
+            <div class="header-controls">
+                <button 
+                    id="themeToggle" 
+                    class="theme-toggle" 
+                    aria-label="Toggle dark mode"
+                    title="Toggle Theme (D)"
+                >
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button 
+                    id="fullscreenBtn" 
+                    class="fullscreen-btn" 
+                    aria-label="Toggle fullscreen"
+                    title="Fullscreen (F)"
+                >
+                    <span class="fullscreen-icon">⛶</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- Stopwatches Container -->
+        <section class="stopwatches-section" aria-label="Stopwatches">
+            <div id="stopwatchesContainer" class="stopwatches-container"></div>
+
+            <!-- Add New Stopwatch Button -->
+            <button 
+                id="addStopwatchBtn" 
+                class="add-stopwatch-btn" 
+                aria-label="Add new stopwatch"
+                title="Add New Stopwatch"
+            >
+                <span class="plus-icon">+</span> Add Stopwatch
+            </button>
+        </section>
+
+        <!-- Instructions Section -->
+        <section class="instructions-section" aria-label="Instructions">
+            <details class="instructions-details">
+                <summary class="instructions-summary">⌨️ Keyboard Shortcuts</summary>
+                <div class="instructions-content">
+                    <ul class="shortcuts-list">
+                        <li><kbd>Space</kbd> - Start/Pause current stopwatch</li>
+                        <li><kbd>R</kbd> - Reset current stopwatch</li>
+                        <li><kbd>L</kbd> - Add lap to current stopwatch</li>
+                        <li><kbd>D</kbd> - Toggle dark/light mode</li>
+                        <li><kbd>F</kbd> - Toggle fullscreen</li>
+                        <li><kbd>→</kbd> - Next stopwatch</li>
+                        <li><kbd>←</kbd> - Previous stopwatch</li>
+                    </ul>
+                </div>
+            </details>
+        </section>
+    </main>
+
+    <!-- Audio Element for Lap Notification -->
+    <audio id="lapSound" preload="auto" aria-hidden="true"></audio>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
